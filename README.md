@@ -29,7 +29,7 @@ Soy **administrador de condominios inscrito** en el Registro Nacional (Ley 21.44
 
 ---
 
-## 🩺 Telemedicina: Dr. Sebastián Aravena
+## 🩺 Plataforma de telemedicina
 Plataforma que reemplaza a Reservo, pensada para el paciente y para el médico: agenda pública, pagos en línea y panel con ficha clínica, recetas y licencias (en desarrollo). Antes, un **chatbot de WhatsApp** que agenda horas y deriva a una persona sin dar indicaciones clínicas. Construidos con IA.
 
 ## 🌾 Cotización digital de seguros agrícolas · [silviarodriguezseguros.cl](https://silviarodriguezseguros.cl)
